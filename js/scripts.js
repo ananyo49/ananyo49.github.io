@@ -90,7 +90,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     );
 
-    revealItems.forEach((item) => observer.observe(item));
+    revealItems.forEach((item) => {      item.classList.add('is-pending');      observer.observe(item);    });
   };
 
   const setupCustomCursor = () => {
